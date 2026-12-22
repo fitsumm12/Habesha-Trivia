@@ -1,0 +1,16 @@
+{
+  "name": "habesha-trivia",
+  "version": "1.0.0",
+  "description": "Habesha Trivia — a fast, colourful quiz game about Ethiopia's history, geography, culture, nature, sport and languages.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/questions.test.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}
